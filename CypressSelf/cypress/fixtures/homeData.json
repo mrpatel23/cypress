@@ -1,0 +1,8 @@
+{
+  "fName": "Ankit",
+  "lName": "Patel",
+  "email": "ap20@test.com",
+  "passwd": "Alpha#12345",
+  "loginSuccMsg": "Thank you for registering with Main Website Store.",
+  "logoutSuccMsg":"You are signed out"
+}
